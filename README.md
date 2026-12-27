@@ -1,0 +1,31 @@
+# Create Shared Mod Template
+
+A ready-to-use, pure Java 17 starter template for building a multi-version, cross-loader **Create** addon powered by **[Create Shared](https://github.com/reveltechnologies/Create-Shared)** and **[Revel Lib](https://github.com/reveltechnologies/Revel-Lib)**.
+
+## What's Included
+
+- **Dual `ServiceLoader` entrypoints**: `ExampleRevelEntrypoint` (`RevelLibMod`) and `ExampleCreateEntrypoint` (`CreateSharedMod`)
+- **Items & Creative Tab** (`ModItems`): Custom items and a sorted creative tab via Revel Lib
+- **Kinetic Machine** (`ExampleKineticMillBlock` + `ExampleKineticMillBlockEntity`): Rotational block with stress impact, shaft faces, inline Wrench behavior, Engineer's Goggles tooltip, and NBT-backed kinetic ticking
+- **Create Recipes** (`ModCreateRecipes`): Crushing, Pressing, Heated Mixing (with fluid input), and Sequenced Assembly
+- **Integrations** (`ModCreateIntegrations`): Heat source, Display Link RPM source, Ponder tag, and Ponder storyboard
+- **Loader Metadata**: `META-INF/neoforge.mods.toml`, `META-INF/mods.toml`, and `fabric.mod.json`
+- **CI Workflow**: `.github/workflows/build.yml`
+
+## Quick Start
+
+1. Click **Use this template** on GitHub to create your own repository (or clone this repo).
+2. Update `mod_id`, `mod_name`, `mod_group_id`, and `mod_authors` in `gradle.properties`.
+3. Rename the package `com.example.createaddon`, update both files under `src/main/resources/META-INF/services/`, and rename `assets/example_create_addon/`.
+4. Configure GitHub Packages credentials (`gpr.user` / `gpr.key` in `~/.gradle/gradle.properties`, or `GITHUB_ACTOR` / `GITHUB_TOKEN`).
+5. Build:
+   ```bash
+   ./gradlew build
+   ```
+
+The universal JAR is output to `build/libs/<mod_id>-<version>-common.jar`.
+
+## Documentation
+
+- [Create Shared Wiki](https://github.com/reveltechnologies/Create-Shared/wiki)
+- [Revel Lib Wiki](https://github.com/reveltechnologies/Revel-Lib/wiki)

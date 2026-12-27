@@ -1,0 +1,7 @@
+{
+  "itemGroup.example_create_addon.main": "Example Create Addon",
+  "item.example_create_addon.brass_gear_plate": "Brass Gear Plate",
+  "item.example_create_addon.incomplete_precision_module": "Incomplete Precision Module",
+  "item.example_create_addon.precision_module": "Precision Module",
+  "block.example_create_addon.kinetic_mill": "Kinetic Mill"
+}
