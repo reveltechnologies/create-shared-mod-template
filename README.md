@@ -47,6 +47,8 @@ Argument order is flexible (`./gradlew runclient 1.21.1 neoforge` or `-Ploader=n
 - **Repository:** [reveltechnologies/Create-Shared](https://github.com/reveltechnologies/Create-Shared)
 - **Wiki (Docs):** [Create Shared Wiki](https://github.com/reveltechnologies/Create-Shared/wiki)
 - **Packages:** [GitHub Packages](https://github.com/reveltechnologies/Create-Shared/packages)
+- **Modrinth:** [modrinth.com/mod/create-shared](https://modrinth.com/mod/create-shared)
+- **CurseForge:** [curseforge.com/minecraft/mc-mods/create-shared](https://www.curseforge.com/minecraft/mc-mods/create-shared)
 - **Issues:** [GitHub Issues](https://github.com/reveltechnologies/Create-Shared/issues)
 - **Discord:** [Join our Discord](https://discord.gg/WE4vFTRwcV)
 
